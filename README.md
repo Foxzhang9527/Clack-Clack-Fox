@@ -9,7 +9,7 @@ Grab the latest build from [Releases](https://github.com/Foxzhang9527/Clack-Clac
 | File | What it is |
 | --- | --- |
 | `Clack-Clack-*-Windows-x64-Setup.exe` | Installer. Installs into the current user profile, no admin rights needed |
-| `Clack-Clack-*-Portable-Windows-x64.zip` | Portable. Unzip and run, nothing written to the registry |
+| `Clack-Clack-*-portable-Windows-x64.zip` | Portable. Unzip and run, nothing written to the registry |
 | `Clack-Clack-*-Share-Windows-x64.zip` | Installer + instructions + certificate in one zip, ready to forward to a colleague |
 | `Fox-CodeSigning-Certificate.cer` | Optional. Import it and Windows stops warning about an unknown publisher |
 
@@ -28,11 +28,11 @@ does not trust by default. Two ways to handle it:
 - Right-click the cat: switch to another cat, "Have a smoke" close-up, Party Time DJ mode,
   stage size, settings, show/hide, click-through, pause, restart, quit
 - Scheduled hand-over: pick the times (e.g. `09:00, 18:00`, 24h) and the cat swaps itself,
-  with the original face-off animation; random or round-robin
+  with the hand-over stand-off animation; random or round-robin
 - Party Time: play something with a beat and the keyboard is slapped away for a DJ desk; the
   lights and the cat's motion speed up and slow down with the song
-- Input mirror HUD: top-left panel shows the keys you press, click type, wheel direction and
-  pointer speed, fading out on its own
+- Input mirror HUD (off by default): top-left panel shows the keys you press, click type, wheel
+  direction and pointer speed, fading out on its own
 - Windows 10 / 11 x64 only. No account, no network, fully offline
 
 ## Notes
@@ -42,6 +42,15 @@ If antivirus flags it (global keyboard hooks are often caught by heuristics), ad
 The source is private and maintained by the author only.
 
 ## Changelog
+
+### 0.2.60
+- Hand-over stand-off reworked: the oncoming cat slowly crawls onto the desk, both crouch and
+  hiss at each other, one jumps up onto the keyboard's top edge to show off, then both retreat.
+- Always-on cigarette: a lit cigarette stays in the cat's mouth, the ember pulses and the smoke
+  keeps drifting up; switchable in settings, and hidden during Party Time, hand-over and the
+  smoke close-up.
+- Input mirror HUD now defaults to off, so the desktop stays clean.
+- Cat ears kept to the original pointed design after an ear experiment was rejected.
 
 ### 0.2.50
 - Scheduled hand-over: set one or more daily times, the cat swaps itself with the original
