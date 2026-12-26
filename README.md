@@ -9,8 +9,8 @@
 | 文件 | 用途 |
 |---|---|
 | Clack-Clack-*-Windows-x64-Setup.exe | 双击安装，装到当前用户目录，不需要管理员权限 |
-| Clack-Clack-*-便携版-Windows-x64.zip | 解压即用，不写注册表 |
-| Clack-Clack-*-发给别人.zip | 安装说明 + 证书 + 安装包，直接转发给同事 |
+| Clack-Clack-*-Portable-Windows-x64.zip | 解压即用，不写注册表 |
+| Clack-Clack-*-Share-Windows-x64.zip | 安装说明 + 证书 + 安装包，直接转发给同事（GitHub 只允许英文文件名，包里仍是中文说明） |
 | Fox-CodeSigning-Certificate.cer | 可选。导入后运行时不再提示未知发布者 |
 
 ## 第一次运行提示“未知发布者”
