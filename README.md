@@ -9,8 +9,8 @@ Grab the latest build from [Releases](https://github.com/Foxzhang9527/Clack-Clac
 | File | What it is |
 | --- | --- |
 | `Clack-Clack-*-Windows-x64-Setup.exe` | Installer. Installs into the current user profile, no admin rights needed |
-| `Clack-Clack-*-portable-Windows-x64.zip` | Portable. Unzip and run, nothing written to the registry |
 | `Clack-Clack-*-Share-Windows-x64.zip` | Installer + instructions + certificate in one zip, ready to forward to a colleague |
+| `Clack-Clack-*-Portable-Windows-x64.zip` | Portable. Unzip and run, nothing written to the registry |
 | `Fox-CodeSigning-Certificate.cer` | Optional. Import it and Windows stops warning about an unknown publisher |
 
 ## "Unknown publisher" on first run
