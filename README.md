@@ -1,44 +1,58 @@
 # Clack Clack · Fox
 
-一只住在 Windows 桌面上的敲键盘小猫。这里是**下载页**，源码不对外公开。
+A typing cat living on your Windows desktop. This is the **download page**; the source code is not public.
 
-## 下载
+## Download
 
-到 [Releases](https://github.com/Foxzhang9527/Clack-Clack-Fox/releases) 取最新版：
+Grab the latest build from [Releases](https://github.com/Foxzhang9527/Clack-Clack-Fox/releases):
 
-| 文件 | 用途 |
-|---|---|
-| Clack-Clack-*-Windows-x64-Setup.exe | 双击安装，装到当前用户目录，不需要管理员权限 |
-| Clack-Clack-*-Portable-Windows-x64.zip | 解压即用，不写注册表 |
-| Clack-Clack-*-Share-Windows-x64.zip | 安装说明 + 证书 + 安装包，直接转发给同事（GitHub 只允许英文文件名，包里仍是中文说明） |
-| Fox-CodeSigning-Certificate.cer | 可选。导入后运行时不再提示未知发布者 |
+| File | What it is |
+| --- | --- |
+| `Clack-Clack-*-Windows-x64-Setup.exe` | Installer. Installs into the current user profile, no admin rights needed |
+| `Clack-Clack-*-Portable-Windows-x64.zip` | Portable. Unzip and run, nothing written to the registry |
+| `Clack-Clack-*-Share-Windows-x64.zip` | Installer + instructions + certificate in one zip, ready to forward to a colleague |
+| `Fox-CodeSigning-Certificate.cer` | Optional. Import it and Windows stops warning about an unknown publisher |
 
-## 第一次运行提示“未知发布者”
+## "Unknown publisher" on first run
 
-程序用自签代码签名证书（发布者 Fox）签名，Windows 默认不信任。两种处理方式：
+The app is signed with a self-signed code-signing certificate (publisher Fox), which Windows
+does not trust by default. Two ways to handle it:
 
-1. 点“更多信息” → “仍要运行”，一次即可；
-2. 想彻底不提示：双击 Fox-CodeSigning-Certificate.cer → 安装证书 → 本地计算机 → 受信任的根证书颁发机构 → 完成。
+1. Click "More info" → "Run anyway" — once is enough.
+2. To never see it again: double-click `Fox-CodeSigning-Certificate.cer` → Install Certificate
+   → Local Machine → Trusted Root Certification Authorities → finish.
 
-## 使用
+## Usage
 
-- 猫趴在桌面上，你敲键盘它就伸爪去拍键盘
-- 右键猫咪：换一只猫、Party Time 打碟、画面大小、设置、显示/隐藏、完全穿透、暂停、重启、退出
-- Party Time：放着有鼓点的音乐，键盘被拍飞换成 DJ 台；灯光闪动和猫的动作快慢跟着曲子走
-- 只需 Windows 10 / 11 x64，不联网、不要账号
+- The cat sits on your desktop; type on the keyboard and it reaches over to the matching key
+- Right-click the cat: switch to another cat, "Have a smoke" close-up, Party Time DJ mode,
+  stage size, settings, show/hide, click-through, pause, restart, quit
+- Scheduled hand-over: pick the times (e.g. `09:00, 18:00`, 24h) and the cat swaps itself,
+  with the original face-off animation; random or round-robin
+- Party Time: play something with a beat and the keyboard is slapped away for a DJ desk; the
+  lights and the cat's motion speed up and slow down with the song
+- Input mirror HUD: top-left panel shows the keys you press, click type, wheel direction and
+  pointer speed, fading out on its own
+- Windows 10 / 11 x64 only. No account, no network, fully offline
 
-## 说明
+## Notes
 
-若杀毒软件误报（全局键盘钩子这类接口常被启发式规则误判），加入排除项即可。
+If antivirus flags it (global keyboard hooks are often caught by heuristics), add an exclusion.
 
-源码为闭源私有，仅作者本人维护。
-## 更新记录
+The source is private and maintained by the author only.
+
+## Changelog
 
 ### 0.2.50
-- 定时换班：设置里可设 09:00、18:00 等多个时间点，到点自动换猫，仍走原版对峙动画；关机时段不补换，可选随机或轮流。
-- 来一根（特写）：右键猫咪就能让镜头拉近、叼烟吐烟圈、抖烟灰，约 10 秒，一动键鼠立刻收尾。
-- 键鼠动作回显：左上角面板实时显示键帽、左右键/双击、滚轮方向与鼠标移动速度，2.6 秒自动淡出，隐私模式只显示圆点。
-- 3D 光影：暖高光 + 底部压暗 + 边缘反光 + 双层贴地投影，可在设置里关闭。
+- Scheduled hand-over: set one or more daily times, the cat swaps itself with the original
+  face-off animation; slots missed while the PC was off are skipped; random or round-robin.
+- "Have a smoke" close-up: right-click the cat, the camera pushes in, it lights up, inhales,
+  blows rings and flicks ash for ~10 seconds; any key or mouse movement ends it.
+- Input mirror HUD: keycaps, left/right/double click, wheel direction and pointer speed in a
+  small panel that fades out after 2.6 seconds; privacy mode shows dots only.
+- 3D shading: warm key light, bottom falloff, rim light and a two-layer contact shadow,
+  switchable in settings.
 
 ### 0.2.45
-- Party Time 打碟台按曲速自适应：自动估算 BPM，慢歌整套放慢、快歌一起加速。
+- Party Time follows the tempo: BPM is estimated from the music, slow songs slow the whole
+  scene down, fast ones speed it up.
